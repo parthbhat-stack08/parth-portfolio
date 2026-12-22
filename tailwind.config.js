@@ -1,0 +1,40 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx,ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        obsidian: '#0f0e13',
+        ink: '#0f0e13',
+        'ink-2': '#18161f',
+        'ink-3': '#24212d',
+        paper: '#f3ede0',
+        cream: '#fbf7ef',
+        card: '#fffdf7',
+        map: '#f4f0e7',
+        hot: '#ff5a36',
+        'hot-deep': '#c63a19',
+        sun: '#ffcf3d',
+        cobalt: '#3a5bff',
+        'cobalt-deep': '#2337b8',
+        rose: '#ff8cc6',
+        mint: '#6fe3c1',
+        violet: '#a990ff',
+        azure: '#8fb1ff',
+        mat: '#12463c',
+        'mat-deep': '#0c332b',
+        fg: '#f1ece2',
+        'fg-dim': '#aaa4b5',
+      },
+      fontFamily: {
+        display: ['"Archivo"', 'system-ui', 'sans-serif'],
+        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+        body: ['"Manrope"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+        hand: ['"Kalam"', 'cursive'],
+        term: ['"VT323"', 'monospace'],
+      },
+    },
+  },
+  plugins: [],
+};
